@@ -21,5 +21,6 @@ Después reinicia Claude Code.
 | `fact-checker` | Verifica datos con fuentes | [daymade/claude-code-skills](https://github.com/daymade/claude-code-skills) |
 | `pptx` | Presentaciones PowerPoint | [anthropics/skills](https://github.com/anthropics/skills) |
 | `frontend-slides` | Presentaciones web HTML animadas | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) |
+| 7 skills de UI/UX Pro Max (`ui-ux-pro-max`, `ui-styling`, `design`, `design-system`, `brand`, `banner-design`, `slides`) | Diseño de webs y apps, identidad de marca, banners | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 
 Cada skill conserva la licencia de su autor original (ver archivos LICENSE dentro de cada carpeta cuando existen).
