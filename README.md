@@ -21,5 +21,6 @@ Después reinicia Claude Code.
 | `fact-checker` | Verifica datos con fuentes | [daymade/claude-code-skills](https://github.com/daymade/claude-code-skills) |
 | `pptx` | Presentaciones PowerPoint | [anthropics/skills](https://github.com/anthropics/skills) |
 | `frontend-slides` | Presentaciones web HTML animadas | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) |
+| `voice-dna-creator` | Analiza tus textos y crea tu perfil de voz (Voice DNA) para que Claude escriba como tú | [az9713/ai-co-writing-claude-skills](https://github.com/az9713/ai-co-writing-claude-skills) |
 
 Cada skill conserva la licencia de su autor original (ver archivos LICENSE dentro de cada carpeta cuando existen).
