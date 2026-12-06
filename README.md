@@ -24,3 +24,9 @@ Después reinicia Claude Code.
 | 7 skills de UI/UX Pro Max (`ui-ux-pro-max`, `ui-styling`, `design`, `design-system`, `brand`, `banner-design`, `slides`) | Diseño de webs y apps, identidad de marca, banners | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 
 Cada skill conserva la licencia de su autor original (ver archivos LICENSE dentro de cada carpeta cuando existen).
+
+## Archivos .zip para claude.ai
+
+En `zips/` hay un .zip por skill (menos `pptx`, que claude.ai ya trae).
+Para usarlas en el chat normal de Claude: claude.ai → Configuración → Capacidades → Skills → Subir skill, y elige el .zip.
+Desde el móvil o la tablet: abre el .zip en GitHub y pulsa el botón de descarga.
