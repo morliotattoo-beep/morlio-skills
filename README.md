@@ -32,6 +32,7 @@ Después reinicia Claude Code.
 | `earshot`, `real-sound` | Efectos de sonido para webs, juegos y vídeos, y escuchar/revisar audio (necesita la herramienta `earshot`, ver abajo) | [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) (MIT) |
 | `openverse-sfx` | Busca música y efectos gratis con licencia abierta en Openverse, los ajusta al vídeo y escribe los créditos | [Varnan-Tech/opendirectory](https://github.com/Varnan-Tech/opendirectory) (MIT) |
 | `foley` | Pone efectos de sonido a un vídeo: sonidos CC0 de Openverse, elegidos y sincronizados con earshot | [ekcheungAI/foley-skill](https://github.com/ekcheungAI/foley-skill) (MIT) |
+| `real-sfx` | Diseño de sonido para vídeos de motion con sonidos grabados reales de tu propia librería; trae 78 sonidos de interfaz CC0 | [Clipwing/skills](https://github.com/Clipwing/skills) (scripts MIT, sonidos CC0) |
 
 Cada skill conserva la licencia de su autor original (ver archivos LICENSE dentro de cada carpeta cuando existen).
 
